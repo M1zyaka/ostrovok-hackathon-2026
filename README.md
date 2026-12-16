@@ -1,15 +1,12 @@
 # о! Поехали · Ostrovok Hackathon 2026
 
-Our team built a trip planner that works in Telegram. Travelers can describe a trip in a text or voice message, compare up to three options, and change their plans without starting over.
+We built an AI travel assistant for the Ostrovok Hackathon. It takes a text or voice request, asks about missing details, and suggests up to three trips based on the traveler’s budget and preferences. If the dates or budget change, the assistant can revise the itinerary without asking the traveler to start over.
 
 ## My contribution
 
-I handled data parsing and built both parts of the Telegram experience.
+My main contribution was bringing the AI assistant to Telegram. I built the **Telegram bot** for text and voice conversations and the **Mini App** for comparing hotels, routes, and estimated costs side by side.
 
-- **Telegram bot** — Travelers describe their plans in chat, answer follow-up questions, and receive reminders for the itinerary they choose.
-- **Telegram Mini App** — Travelers compare hotels, routes, and estimated costs side by side. They can open hotel photos and review the full itinerary before choosing a trip.
-
-The bot and Mini App share a trip plan through the same API. A date change in chat updates the options in the Mini App.
+I connected both to the same API so travelers can switch between chat and the Mini App without losing their trip details. I also worked on parsing travel data.
 
 ## Example trip
 
